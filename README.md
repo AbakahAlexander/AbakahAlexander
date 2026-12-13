@@ -23,5 +23,7 @@ Computer Engineer with a strong background in hardware development, software eng
 ### 📫 Connect with Me  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexander-a-519445204/)  
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=AbakahAlexander)
+## 🏆 GitHub Trophies
+
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=AbakahAlexander&theme=tokyonight&no-frame=true&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 
