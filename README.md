@@ -1,8 +1,6 @@
-# Hi there, I'm Abakah Alexander 👋  
+# Hi there 👋  
 
-### Passionate about Hardware, Software & AI  
-
-Computer Engineer with a strong background in hardware development, software engineering, and AI-driven solutions. Passionate about bridging the gap between hardware and software, developing efficient systems, and creating impactful technology for real-world applications.
+I love the art of building things - from hardware and software to AI infrastructure and the systems that connect them.
 
 ---
 
