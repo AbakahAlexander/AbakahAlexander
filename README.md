@@ -1,6 +1,6 @@
 # Hi there 👋  
 
-I love the art of building things - from hardware and software to AI infrastructure and the systems that connect them.
+I love the art of building things that matter.
 
 ---
 
